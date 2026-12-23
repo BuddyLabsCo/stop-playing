@@ -1,2 +1,5 @@
-# stop-playing
-A playful Android self-discipline app that uses humorous accessibility overlays and paired social accountability.
+# 别玩了
+
+「别玩了」是一款面向中文用户的 Android 自律应用，界面只支持简体中文。你可以为应用和分组设置使用时段与每日额度。触发限制时，应用会通过无障碍服务显示搞怪遮罩，提醒你停一停。
+
+你和好友可以在同一个应用里配对，互相监督。需要临时使用受限应用时，可以向监督人申请放行，也可以观看激励广告。
